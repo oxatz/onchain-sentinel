@@ -1,0 +1,6 @@
+# Core runtime is stdlib-only. These are optional extras.
+openai>=1.0          # only needed if you want LLM triage
+pyyaml>=6.0          # config parsing
+
+# dev
+pytest>=8.0
